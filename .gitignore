@@ -1,0 +1,8 @@
+# Ignore PDFs
+*.pdf
+
+# Ignore PowerPoint files
+*.pptx
+
+# Ignore macOS system files
+.DS_Store
