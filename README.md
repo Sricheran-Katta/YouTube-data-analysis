@@ -9,8 +9,9 @@ This project analyzes global YouTube statistics.
 - seaborn
 
 ## How to Run
-1. Install required libraries
-2. Run the Python file
+1. Clone the repo
+2. Install required packages
+3. Run `youtube_data_analysis.py`
 
 ## Author
 Sricheran Katta
